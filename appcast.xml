@@ -6,6 +6,22 @@
     <description>DockShelf updates</description>
     <language>en</language>
     <item>
+      <title>DockShelf 1.1.25</title>
+      <pubDate>Tue, 08 Dec 2026 00:53:32 +0100</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>1.1.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>DockShelf 1.1.25</h3>
+<ul>
+<li>Ruhigere Bewegung: Neue Objekte landen weich und ohne Wippen, entfernte gehen schneller hinaus. Das Shelf gleitet beim Ein- und Ausblenden ein paar Punkte zum Dock hin. Der Fächer öffnet sich von der großen Taste aus nacheinander und blendet beim Schließen aus.</li>
+<li>Laufende Übertragungen im Popover kommen und gehen mit sanfter Bewegung.</li>
+<li>Mit „Bewegung reduzieren“ in macOS bleibt es bei kurzem Ein- und Ausblenden.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/maxxerzy/dockshelf-releases/releases/download/v1.1.25/DockShelf-1.1.25.dmg" sparkle:edSignature="4kXJeVPpdfDj4807iZDgNOu2245E6/iuwyYbNueGsnLOh/bBFeAS7CpDa+Mqarcz9rqkkOfxSUxDJ0qdynVCBg==" length="16647651" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>DockShelf 1.1.24</title>
       <pubDate>Wed, 18 Nov 2026 00:08:36 +0100</pubDate>
       <sparkle:version>42</sparkle:version>
