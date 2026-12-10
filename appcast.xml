@@ -6,6 +6,25 @@
     <description>DockShelf updates</description>
     <language>en</language>
     <item>
+      <title>DockShelf 1.1.27</title>
+      <pubDate>Thu, 10 Dec 2026 21:53:09 +0100</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>1.1.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>DockShelf 1.1.27</h3>
+<ul>
+<li>Im selben Netzwerk gehen Dateien jetzt direkt von Mac zu Mac, sonst wie bisher über den Server. macOS fragt dafür einmal nach dem lokalen Netzwerk; unter Einstellungen › Teilen lässt es sich abschalten.</li>
+<li>Vor großen Dateien (ab 2 GB, einstellbar) fragt DockShelf, ob du sie annehmen willst. Lehnst du ab, erfährt es die andere Person.</li>
+<li>Unter Einstellungen › Teilen steht ein Verlauf der letzten Sendungen, mit „Im Finder zeigen“ und „Erneut senden“.</li>
+<li>Mit „Senden mit Notiz“ im Fächer oder Menü geht ein kurzer Text mit, der beim Empfänger in der Mitteilung steht.</li>
+<li>Dateien lassen sich zum Senden auf das DockShelf-Symbol in der Menüleiste ziehen.</li>
+<li>Ein zweiter Rechtsklick auf dasselbe Objekt schließt den Fächer wieder.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/maxxerzy/dockshelf-releases/releases/download/v1.1.27/DockShelf-1.1.27.dmg" sparkle:edSignature="ybnmHo3s3lCvpGCds8kLMta+HAeOFZ0HPx36OMqXtK4z69ILyugnLgU/AufFw6arxA3wBcGkagqMBcdbfH6TBA==" length="17107794" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>DockShelf 1.1.26</title>
       <pubDate>Thu, 10 Dec 2026 01:16:55 +0100</pubDate>
       <sparkle:version>44</sparkle:version>
