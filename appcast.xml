@@ -6,6 +6,22 @@
     <description>DockShelf updates</description>
     <language>en</language>
     <item>
+      <title>DockShelf 1.1.29</title>
+      <pubDate>Thu, 31 Dec 2026 02:57:40 +0100</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>1.1.29</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>DockShelf 1.1.29</h3>
+<ul>
+<li>Tastaturmodus: Quick Look (Leertaste) beendet ihn nicht mehr. Bei offener Vorschau zeigen die Pfeile den nächsten Eintrag, Leertaste oder Esc schließt sie, und nach dem Verlassen des Modus bekommt deine App die Tastatur sofort zurück.</li>
+<li>Ausgeblendete Shelves brauchen fast keine Rechenleistung mehr.</li>
+<li>Teilen: Bricht der Empfänger mit „Stopp“ ab, erfährt es der Absender als Ablehnung. Große Dateien, die auf eine Antwort warten, halten andere Sendungen nicht mehr auf, und eine beschädigte Übertragung wird gemeldet, statt endlos neu zu beginnen.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/maxxerzy/dockshelf-releases/releases/download/v1.1.29/DockShelf-1.1.29.dmg" sparkle:edSignature="E50eVv5NMQcLIeI4h+9nzkmlW9IZ5bp5+sOzVqBa9Uj/X/iLf3fvVUjI3rBsezVcpz8Au84efsNtkNMyiEbKDA==" length="17136338" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>DockShelf 1.1.28</title>
       <pubDate>Thu, 31 Dec 2026 01:44:54 +0100</pubDate>
       <sparkle:version>46</sparkle:version>
