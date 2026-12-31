@@ -6,6 +6,23 @@
     <description>DockShelf updates</description>
     <language>en</language>
     <item>
+      <title>DockShelf 1.1.28</title>
+      <pubDate>Thu, 31 Dec 2026 01:44:54 +0100</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>1.1.28</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>DockShelf 1.1.28</h3>
+<ul>
+<li>Die Shelves verschwinden nicht mehr, wenn du im Finder eine Datei ziehst.</li>
+<li>Scrollen in den Shelves braucht rund ein Sechstel weniger Rechenleistung; ein Klick im Ordner-Shelf zeichnet nur noch das angeklickte Objekt neu.</li>
+<li>Teilen: Eine Datei wird bei langsamer Leitung nicht mehr doppelt gesendet, große Dateien bleiben nach einem Wechsel vom direkten Weg auf den Server nicht mehr hängen, und ein Ablehnen kommt immer beim Absender an.</li>
+<li>Teilen im selben Netzwerk prüft jetzt, dass jedes Stück angekommen ist, bevor die Datei als empfangen gilt.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/maxxerzy/dockshelf-releases/releases/download/v1.1.28/DockShelf-1.1.28.dmg" sparkle:edSignature="K9oPJhFXGRk8h4WN6dTmy/zeZ5HDCyd8gED0/uP2hM6/tjxn8O8p2ToIiay5kkTY2VvXZ/mmikipTA7ZxHfSDw==" length="17141892" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>DockShelf 1.1.27</title>
       <pubDate>Thu, 10 Dec 2026 21:53:09 +0100</pubDate>
       <sparkle:version>45</sparkle:version>
